@@ -1,0 +1,9 @@
+{
+  "name": "Moliya",
+  "description": "A high-end, multi-modal creative suite powered by Gemini. Features real-time voice conversation, advanced image generation, high-fidelity video creation with Veo, and intelligent search-grounded chat.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
